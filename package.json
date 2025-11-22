@@ -1,0 +1,12 @@
+{
+  "name": "tourism-assistant",
+  "version": "1.0.0",
+  "description": "A Node.js console app for a multi-agent tourism assistant.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "axios": "^1.5.0"
+  }
+}
